@@ -165,8 +165,8 @@
         }
     </script>
 
-</body>
-</html>
+This UI host website development kits, ready-made templates, AI tools, curated scripts, and online business/marketing resources. It also shares digital marketing tutorials and tech tips on the
+
 
 
 
